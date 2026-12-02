@@ -43,7 +43,7 @@ proxy-groups:
       - 🇺🇸 美国华盛顿 - ZeroTrust
       - 🇺🇸 美国华盛顿 - Convera
       - 🇩🇪 德国 - 104 Pro
-  - name: Preferred
+  - name: ✨ Preferred
     type: select
     proxies:
       - 🇺🇸 美国洛杉矶DMIT - Reality
@@ -154,7 +154,7 @@ rules:
   - IP-CIDR,150.109.222.110/32,🌎 Proxies
   - IP-CIDR,203.205.220.62/32,🌎 Proxies
   # Wealthsimple
-  - DOMAIN-SUFFIX,wealthsimple.com,Preferred
+  - DOMAIN-SUFFIX,wealthsimple.com,✨ Preferred
   # Linkedin
   - DOMAIN,e122475.dscg.akamaiedge.net,🌎 Proxies
   - DOMAIN,licdn.cn.cdn20.com,🌎 Proxies
