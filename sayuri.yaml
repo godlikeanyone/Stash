@@ -23,7 +23,7 @@ proxies:
   - {name: 🇺🇸 美国华盛顿 - Convera, server: convera.com, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}}
   - {name: 🇩🇪 德国 - 104 Pro, server: 104.26.12.27, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}}
 proxy-groups:
-  - name: Proxies
+  - name: 🌎 Proxies
     type: select
     proxies:
       - 🇺🇸 美国洛杉矶DMIT - Reality
@@ -31,7 +31,6 @@ proxy-groups:
       - 🌐全球智能路由 - 移动优化
       - 🌐全球智能路由 - 阿里云
       - 🌐全球智能路由 - 日本
-      - 🌐全球智能路由 - 美国evoxt
       - 🌐全球智能路由 - 美国
       - 🌐全球智能路由 - 英国
       - 🌐全球智能路由 - 台湾
@@ -61,113 +60,113 @@ rules:
   # Time.is
   - DOMAIN,time.is,DIRECT
   # 无忧行
-  - DOMAIN,app3.jegotrip.com.cn,Proxies
+  - DOMAIN,app3.jegotrip.com.cn,🌎 Proxies
   # Bilibili
-  - DOMAIN,api.bilibili.com,Proxies
+  - DOMAIN,api.bilibili.com,🌎 Proxies
   # 即刻
-  - DOMAIN-SUFFIX,ruguoapp.com,Proxies
-  - DOMAIN-SUFFIX,jellow.site,Proxies
+  - DOMAIN-SUFFIX,ruguoapp.com,🌎 Proxies
+  - DOMAIN-SUFFIX,jellow.site,🌎 Proxies
   # 懂车帝
-  - DOMAIN-SUFFIX,dcarapi.com,Proxies
+  - DOMAIN-SUFFIX,dcarapi.com,🌎 Proxies
   # 微博
-  - DOMAIN,api.weibo.cn,Proxies
-  - DOMAIN-SUFFIX,weibo.com,Proxies
+  - DOMAIN,api.weibo.cn,🌎 Proxies
+  - DOMAIN-SUFFIX,weibo.com,🌎 Proxies
   # 百度贴吧
-  - DOMAIN,tieba.baidu.com,Proxies
-  - DOMAIN,tiebac.baidu.com,Proxies
-  - DOMAIN,c.tieba.baidu.com,Proxies
+  - DOMAIN,tieba.baidu.com,🌎 Proxies
+  - DOMAIN,tiebac.baidu.com,🌎 Proxies
+  - DOMAIN,c.tieba.baidu.com,🌎 Proxies
   # 小红书
-  - DOMAIN,sns-na-i9.xhscdn.com,Proxies
-  - DOMAIN,sns-video-yc.xhscdn.com,Proxies
-  - DOMAIN-SUFFIX,xiaohongshu.com,Proxies
-  - IP-CIDR,114.55.236.88/32,Proxies
-  - IP-CIDR,47.97.64.97/32,Proxies
-  - IP-CIDR,47.97.66.48/32,Proxies
-  - IP-CIDR,81.69.116.86/32,Proxies
-  - IP-CIDR,119.45.249.52/32,Proxies
-  - IP-CIDR,81.69.116.87/32,Proxies
-  - IP-CIDR,119.45.2.92/32,Proxies
-  - IP-CIDR,1.13.12.27/32,Proxies
-  - IP-CIDR,81.69.116.102/32,Proxies
-  - IP-CIDR,43.159.25.122/32,Proxies
-  - IP-CIDR,43.159.25.28/32,Proxies
-  - IP-CIDR,47.246.29.223/32,Proxies
-  - IP-CIDR,47.246.29.226/32,Proxies
-  - IP-CIDR,47.246.29.227/32,Proxies
-  - IP-CIDR,47.246.29.225/32,Proxies
-  - IP-CIDR,47.246.29.224/32,Proxies
-  - IP-CIDR,47.246.29.222/32,Proxies
-  - IP-CIDR,47.246.29.229/32,Proxies
-  - IP-CIDR,47.246.29.228/32,Proxies
-  - IP-CIDR,211.152.149.12/32,Proxies
-  - IP-CIDR,49.51.224.95/32,Proxies
-  - IP-CIDR,43.175.44.15/32,Proxies
-  - IP-CIDR,23.236.104.30/32,Proxies
-  - IP-CIDR,43.132.81.61/32,Proxies
-  - IP-CIDR,101.33.27.26/32,Proxies
-  - IP-CIDR,43.152.29.38/32,Proxies
-  - IP-CIDR,43.152.26.110/32,Proxies
-  - IP-CIDR,101.33.11.32/32,Proxies
-  - IP-CIDR,163.181.1.228/32,Proxies
-  - IP-CIDR,163.181.1.226/32,Proxies
-  - IP-CIDR,163.181.1.230/32,Proxies
-  - IP-CIDR,163.181.1.227/32,Proxies
-  - IP-CIDR,163.181.1.231/32,Proxies
-  - IP-CIDR,163.181.1.229/32,Proxies
-  - IP-CIDR,163.181.1.224/32,Proxies
-  - IP-CIDR,163.181.1.225/32,Proxies
-  - IP-CIDR,47.246.23.230/32,Proxies
-  - IP-CIDR,47.246.23.234/32,Proxies
-  - IP-CIDR,47.246.23.228/32,Proxies
-  - IP-CIDR,47.246.23.233/32,Proxies
-  - IP-CIDR,47.246.23.231/32,Proxies
-  - IP-CIDR,47.246.23.232/32,Proxies
-  - IP-CIDR,47.246.23.227/32,Proxies
-  - IP-CIDR,47.246.23.229/32,Proxies
-  - IP-CIDR,43.152.42.109/32,Proxies
-  - IP-CIDR,43.175.22.27/32,Proxies
-  - IP-CIDR,43.175.22.42/32,Proxies
-  - IP-CIDR,43.175.22.26/32,Proxies
-  - IP-CIDR,43.132.84.11/32,Proxies
-  - IP-CIDR,101.33.20.34/32,Proxies
-  - IP-CIDR,49.51.224.105/32,Proxies
-  - IP-CIDR,49.51.224.103/32,Proxies
-  - IP-CIDR,163.181.92.232/32,Proxies
-  - IP-CIDR,163.181.92.233/32,Proxies
-  - IP-CIDR,163.181.92.237/32,Proxies
-  - IP-CIDR,163.181.92.238/32,Proxies
-  - IP-CIDR,163.181.92.231/32,Proxies
-  - IP-CIDR,163.181.92.234/32,Proxies
-  - IP-CIDR,163.181.92.236/32,Proxies
-  - IP-CIDR,163.181.92.235/32,Proxies
-  - IP-CIDR,43.132.83.175/32,Proxies
-  - IP-CIDR,43.132.83.54/32,Proxies
-  - IP-CIDR,43.132.83.9/32,Proxies
-  - IP-CIDR,43.132.91.37/32,Proxies
-  - IP-CIDR,43.132.91.110/32,Proxies
-  - IP-CIDR,43.132.91.45/32,Proxies
-  - IP-CIDR,150.109.222.109/32,Proxies
-  - IP-CIDR,150.109.222.102/32,Proxies
-  - IP-CIDR,150.109.222.97/32,Proxies
-  - IP-CIDR,150.109.223.49/32,Proxies
-  - IP-CIDR,150.109.222.103/32,Proxies
-  - IP-CIDR,150.109.222.99/32,Proxies
-  - IP-CIDR,150.109.222.110/32,Proxies
-  - IP-CIDR,203.205.220.62/32,Proxies
+  - DOMAIN,sns-na-i9.xhscdn.com,🌎 Proxies
+  - DOMAIN,sns-video-yc.xhscdn.com,🌎 Proxies
+  - DOMAIN-SUFFIX,xiaohongshu.com,🌎 Proxies
+  - IP-CIDR,114.55.236.88/32,🌎 Proxies
+  - IP-CIDR,47.97.64.97/32,🌎 Proxies
+  - IP-CIDR,47.97.66.48/32,🌎 Proxies
+  - IP-CIDR,81.69.116.86/32,🌎 Proxies
+  - IP-CIDR,119.45.249.52/32,🌎 Proxies
+  - IP-CIDR,81.69.116.87/32,🌎 Proxies
+  - IP-CIDR,119.45.2.92/32,🌎 Proxies
+  - IP-CIDR,1.13.12.27/32,🌎 Proxies
+  - IP-CIDR,81.69.116.102/32,🌎 Proxies
+  - IP-CIDR,43.159.25.122/32,🌎 Proxies
+  - IP-CIDR,43.159.25.28/32,🌎 Proxies
+  - IP-CIDR,47.246.29.223/32,🌎 Proxies
+  - IP-CIDR,47.246.29.226/32,🌎 Proxies
+  - IP-CIDR,47.246.29.227/32,🌎 Proxies
+  - IP-CIDR,47.246.29.225/32,🌎 Proxies
+  - IP-CIDR,47.246.29.224/32,🌎 Proxies
+  - IP-CIDR,47.246.29.222/32,🌎 Proxies
+  - IP-CIDR,47.246.29.229/32,🌎 Proxies
+  - IP-CIDR,47.246.29.228/32,🌎 Proxies
+  - IP-CIDR,211.152.149.12/32,🌎 Proxies
+  - IP-CIDR,49.51.224.95/32,🌎 Proxies
+  - IP-CIDR,43.175.44.15/32,🌎 Proxies
+  - IP-CIDR,23.236.104.30/32,🌎 Proxies
+  - IP-CIDR,43.132.81.61/32,🌎 Proxies
+  - IP-CIDR,101.33.27.26/32,🌎 Proxies
+  - IP-CIDR,43.152.29.38/32,🌎 Proxies
+  - IP-CIDR,43.152.26.110/32,🌎 Proxies
+  - IP-CIDR,101.33.11.32/32,🌎 Proxies
+  - IP-CIDR,163.181.1.228/32,🌎 Proxies
+  - IP-CIDR,163.181.1.226/32,🌎 Proxies
+  - IP-CIDR,163.181.1.230/32,🌎 Proxies
+  - IP-CIDR,163.181.1.227/32,🌎 Proxies
+  - IP-CIDR,163.181.1.231/32,🌎 Proxies
+  - IP-CIDR,163.181.1.229/32,🌎 Proxies
+  - IP-CIDR,163.181.1.224/32,🌎 Proxies
+  - IP-CIDR,163.181.1.225/32,🌎 Proxies
+  - IP-CIDR,47.246.23.230/32,🌎 Proxies
+  - IP-CIDR,47.246.23.234/32,🌎 Proxies
+  - IP-CIDR,47.246.23.228/32,🌎 Proxies
+  - IP-CIDR,47.246.23.233/32,🌎 Proxies
+  - IP-CIDR,47.246.23.231/32,🌎 Proxies
+  - IP-CIDR,47.246.23.232/32,🌎 Proxies
+  - IP-CIDR,47.246.23.227/32,🌎 Proxies
+  - IP-CIDR,47.246.23.229/32,🌎 Proxies
+  - IP-CIDR,43.152.42.109/32,🌎 Proxies
+  - IP-CIDR,43.175.22.27/32,🌎 Proxies
+  - IP-CIDR,43.175.22.42/32,🌎 Proxies
+  - IP-CIDR,43.175.22.26/32,🌎 Proxies
+  - IP-CIDR,43.132.84.11/32,🌎 Proxies
+  - IP-CIDR,101.33.20.34/32,🌎 Proxies
+  - IP-CIDR,49.51.224.105/32,🌎 Proxies
+  - IP-CIDR,49.51.224.103/32,🌎 Proxies
+  - IP-CIDR,163.181.92.232/32,🌎 Proxies
+  - IP-CIDR,163.181.92.233/32,🌎 Proxies
+  - IP-CIDR,163.181.92.237/32,🌎 Proxies
+  - IP-CIDR,163.181.92.238/32,🌎 Proxies
+  - IP-CIDR,163.181.92.231/32,🌎 Proxies
+  - IP-CIDR,163.181.92.234/32,🌎 Proxies
+  - IP-CIDR,163.181.92.236/32,🌎 Proxies
+  - IP-CIDR,163.181.92.235/32,🌎 Proxies
+  - IP-CIDR,43.132.83.175/32,🌎 Proxies
+  - IP-CIDR,43.132.83.54/32,🌎 Proxies
+  - IP-CIDR,43.132.83.9/32,🌎 Proxies
+  - IP-CIDR,43.132.91.37/32,🌎 Proxies
+  - IP-CIDR,43.132.91.110/32,🌎 Proxies
+  - IP-CIDR,43.132.91.45/32,🌎 Proxies
+  - IP-CIDR,150.109.222.109/32,🌎 Proxies
+  - IP-CIDR,150.109.222.102/32,🌎 Proxies
+  - IP-CIDR,150.109.222.97/32,🌎 Proxies
+  - IP-CIDR,150.109.223.49/32,🌎 Proxies
+  - IP-CIDR,150.109.222.103/32,🌎 Proxies
+  - IP-CIDR,150.109.222.99/32,🌎 Proxies
+  - IP-CIDR,150.109.222.110/32,🌎 Proxies
+  - IP-CIDR,203.205.220.62/32,🌎 Proxies
   # Wealthsimple
   - DOMAIN-SUFFIX,wealthsimple.com,Preferred
   # Linkedin
-  - DOMAIN,e122475.dscg.akamaiedge.net,Proxies
-  - DOMAIN,licdn.cn.cdn20.com,Proxies
-  - DOMAIN,linkedin.sc.omtrdc.net,Proxies
-  - DOMAIN-SUFFIX,bizographics.com,Proxies
-  - DOMAIN-SUFFIX,l-0005.dc-msedge.net,Proxies
-  - DOMAIN-SUFFIX,l-0005.l-msedge.net,Proxies
-  - DOMAIN-SUFFIX,licdn.cn,Proxies
-  - DOMAIN-SUFFIX,licdn.com,Proxies
-  - DOMAIN-SUFFIX,linkedin.at,Proxies
-  - DOMAIN-SUFFIX,linkedin.cn,Proxies
-  - DOMAIN-SUFFIX,linkedin.com,Proxies
-  - DOMAIN-SUFFIX,lnkd.in,Proxies
+  - DOMAIN,e122475.dscg.akamaiedge.net,🌎 Proxies
+  - DOMAIN,licdn.cn.cdn20.com,🌎 Proxies
+  - DOMAIN,linkedin.sc.omtrdc.net,🌎 Proxies
+  - DOMAIN-SUFFIX,bizographics.com,🌎 Proxies
+  - DOMAIN-SUFFIX,l-0005.dc-msedge.net,🌎 Proxies
+  - DOMAIN-SUFFIX,l-0005.l-msedge.net,🌎 Proxies
+  - DOMAIN-SUFFIX,licdn.cn,🌎 Proxies
+  - DOMAIN-SUFFIX,licdn.com,🌎 Proxies
+  - DOMAIN-SUFFIX,linkedin.at,🌎 Proxies
+  - DOMAIN-SUFFIX,linkedin.cn,🌎 Proxies
+  - DOMAIN-SUFFIX,linkedin.com,🌎 Proxies
+  - DOMAIN-SUFFIX,lnkd.in,🌎 Proxies
   - GEOIP,CN,DIRECT
-  - MATCH,Proxies
+  - MATCH,🌎 Proxies
