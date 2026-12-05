@@ -74,7 +74,7 @@ rules:
   - DOMAIN,airclipbd.com,DIRECT
   - DOMAIN,boardrop.app,DIRECT
   # Speedtest
-  - DOMAIN,speed.do,DIRECT
+  - DOMAIN,speedtest.im,DIRECT
   # Time.is
   - DOMAIN,time.is,DIRECT
   # 无忧行
