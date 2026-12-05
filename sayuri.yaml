@@ -70,6 +70,8 @@ rules:
   - DOMAIN-SUFFIX,apple.com,DIRECT
   - IP-ASN,714,DIRECT
   - IP-ASN,6185,DIRECT
+  # WeChat
+  - IP-ASN,132203,DIRECT
   # AirClipboard
   - DOMAIN,airclipbd.com,DIRECT
   - DOMAIN,boardrop.app,DIRECT
