@@ -1,8 +1,6 @@
 port: 7890
 socks-port: 7891
-mode: Rule
-log-level: info
-external-controller: :9090
+mode: rule
 
 proxies:
   - {name: MASQUE-v4-197.2-443-bing, type: masque, server: 162.159.197.2, port: 443, private-key: MDECAQEEIHSwnXPsSytzvGblM8sTwJzh2jGYyLZO7m/8FYY/B6KDoAoGCCqGSM49AwEH, public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==, ip: 100.96.0.11, ipv6: 2606:4700:cf1:1000::2, uri: https://cloudflareaccess.com, mtu: 1280, udp: true, remote-dns-resolve: true, congestion-controller: bbr, dns: [1.1.1.1, 8.8.8.8], sni: www.bing.com}
