@@ -5,31 +5,16 @@ log-level: info
 external-controller: :9090
 
 proxies:
-  - dns:
-      - 1.1.1.1
-      - 2606:4700:4700::1111
-    ip: 172.16.0.2
-    ipv6: 2606:4700:110:8437:6e3a:76c0:a1fb:3c77
-    keepalive: 45
-    mtu: 1280
-    name: WARP
-    password:
-    port: 2408
-    private-key: qG0ckCD5ndr/2L8PY8m1RiKXoP2zFQIm4MKrbqgdy1g=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved:
-      - 140
-      - 5
-      - 54
-    server: 162.159.138.178
-    type: wireguard
-    benchmark-url: https://1.1.1.1/generate_204
+  - {name: WARP, type: wireguard, server: 162.159.138.178, port: 2408, ip: 172.16.0.2, ipv6: 2606:4700:110:8437:6e3a:76c0:a1fb:3c77, private-key: qG0ckCD5ndr/2L8PY8m1RiKXoP2zFQIm4MKrbqgdy1g=, public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=, reserved: [140, 5, 54], mtu: 1280, keepalive: 45, dns: [1.1.1.1, 2606:4700:4700::1111], password: null, benchmark-url: https://1.1.1.1/generate_204}
+  - {name: RBQ, type: wireguard, ip: 172.16.0.2, ipv6: 2606:4700:110:8590:63e1:f22f:a800:ef71, private-key: "+OFKCQJ9U2tRlsE37khm3MsHJkY099vLIW00HVkNRXI=", peers: [{server: engage.cloudflareclient.com, port: 2408, public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", allowed-ips: ["0.0.0.0/0", "::/0"], reserved: [191, 120, 149]}], udp: true, mtu: 1280, remote-dns-resolve: false, dns: [1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001]}
 
 proxy-groups:
   - name: 🌎 Proxies
     type: select
     proxies:
       - WARP
+      - RBQ
+
 rules:
   - GEOIP,CN,DIRECT
   - MATCH,🌎 Proxies
