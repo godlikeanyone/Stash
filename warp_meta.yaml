@@ -42,5 +42,51 @@ proxy-groups:
       - MASQUE-v6-102-1-8095-research
 
 rules:
+  # Apple
+  - DOMAIN-SUFFIX,apple.com,DIRECT
+  - IP-ASN,714,DIRECT
+  - IP-ASN,6185,DIRECT
+  # WeChat
+  - IP-ASN,132203,DIRECT
+  # AirClipboard
+  - DOMAIN,airclipbd.com,DIRECT
+  - DOMAIN,boardrop.app,DIRECT
+  # Speedtest
+  - DOMAIN,speedtest.im,DIRECT
+  # Time.is
+  - DOMAIN,time.is,DIRECT
+  # 无忧行
+  - DOMAIN,app3.jegotrip.com.cn,🌎 Proxies
+  # Bilibili
+  - DOMAIN,api.bilibili.com,🌎 Proxies
+  # 即刻
+  - DOMAIN-SUFFIX,ruguoapp.com,🌎 Proxies
+  - DOMAIN-SUFFIX,jellow.site,🌎 Proxies
+  # 懂车帝
+  - DOMAIN-SUFFIX,dcarapi.com,🌎 Proxies
+  # 微博
+  - DOMAIN,api.weibo.cn,🌎 Proxies
+  - DOMAIN-SUFFIX,weibo.com,🌎 Proxies
+  # 百度贴吧
+  - DOMAIN,tieba.baidu.com,🌎 Proxies
+  - DOMAIN,tiebac.baidu.com,🌎 Proxies
+  - DOMAIN,c.tieba.baidu.com,🌎 Proxies
+  # 小红书
+  - DOMAIN,sns-na-i9.xhscdn.com,🌎 Proxies
+  - DOMAIN,sns-video-yc.xhscdn.com,🌎 Proxies
+  - DOMAIN-SUFFIX,xiaohongshu.com,🌎 Proxies
+  # Linkedin
+  - DOMAIN,e122475.dscg.akamaiedge.net,🌎 Proxies
+  - DOMAIN,licdn.cn.cdn20.com,🌎 Proxies
+  - DOMAIN,linkedin.sc.omtrdc.net,🌎 Proxies
+  - DOMAIN-SUFFIX,bizographics.com,🌎 Proxies
+  - DOMAIN-SUFFIX,l-0005.dc-msedge.net,🌎 Proxies
+  - DOMAIN-SUFFIX,l-0005.l-msedge.net,🌎 Proxies
+  - DOMAIN-SUFFIX,licdn.cn,🌎 Proxies
+  - DOMAIN-SUFFIX,licdn.com,🌎 Proxies
+  - DOMAIN-SUFFIX,linkedin.at,🌎 Proxies
+  - DOMAIN-SUFFIX,linkedin.cn,🌎 Proxies
+  - DOMAIN-SUFFIX,linkedin.com,🌎 Proxies
+  - DOMAIN-SUFFIX,lnkd.in,🌎 Proxies
   - GEOIP,CN,DIRECT
   - MATCH,🌎 Proxies
