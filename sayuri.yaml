@@ -34,19 +34,19 @@ proxies:
   - {name: 🇭🇰 香港 - 移动优化, server: cf.92555.xyz, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇭🇰 香港 - 牛津大学, server: www.ox.ac.uk, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇭🇰 香港 - 阿里云, server: cfyx.aliyun.20237737.xyz, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: 🇭🇰 香港 - Fossil, server: fossilchina.cn, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: 🇺🇸 美国 - CMIN2, server: 58807.cc.cd, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=ProxyIP.US.CMLiussss.net?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: 🇭🇰 香港 - myShopify, server: 23.227.38.74, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇭🇰 香港 - xreak, server: cf.xreak.top, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇭🇰 香港 - icook, server: icook.hk, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇭🇰 香港 - saas, server: saas.sin.fan, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇭🇰 香港 - GDP, server: www.giannidelprete.it, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: 🇭🇰 香港 - Shopify, server: www.shopify.com, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: 🇺🇸 美国 - CMIN2, server: 58807.cc.cd, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=ProxyIP.US.CMLiussss.net?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇺🇸 美国 - ZeroTrust, server: one.dash.cloudflare.com, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: 🇬🇧 英国 - Cloudflare, server: help.teams.cloudflare.com, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: 🇺🇸 美国 - Fossil, server: fossilchina.cn, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇺🇸 美国 - Convera, server: convera.com, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇺🇸 美国 - NPMJS, server: registry.npmjs.org, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: 🇺🇸 美国 - 104 Pro, server: 104.26.12.27, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: 🇬🇧 英国 - myShopify, server: 23.227.38.74, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: 🇬🇧 英国 - Cloudflare, server: help.teams.cloudflare.com, port: 443, type: vless, uuid: 1950a49e-68b4-44cd-b92b-1fae3729f048, tls: true, client-fingerprint: chrome, skip-cert-verify: false, servername: testfreebird.sayuri.dpdns.org, network: ws, ws-opts: {path: '/proxyip=tw.william.us.ci?ed=2560', headers: {Host: testfreebird.sayuri.dpdns.org}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+
 proxy-groups:
   - name: 🌎 Proxies
     type: select
@@ -57,19 +57,18 @@ proxy-groups:
       - 🇭🇰 香港 - 移动优化
       - 🇭🇰 香港 - 牛津大学
       - 🇭🇰 香港 - 阿里云
-      - 🇭🇰 香港 - Fossil
-      - 🇺🇸 美国 - CMIN2
-      - 🇭🇰 香港 - myShopify
       - 🇭🇰 香港 - xreak
       - 🇭🇰 香港 - icook
       - 🇭🇰 香港 - saas
       - 🇭🇰 香港 - GDP
-      - 🇭🇰 香港 - Shopify
+      - 🇺🇸 美国 - CMIN2
       - 🇺🇸 美国 - ZeroTrust
-      - 🇬🇧 英国 - Cloudflare
+      - 🇺🇸 美国 - Fossil
       - 🇺🇸 美国 - Convera
       - 🇺🇸 美国 - NPMJS
       - 🇺🇸 美国 - 104 Pro
+      - 🇬🇧 英国 - myShopify
+      - 🇬🇧 英国 - Cloudflare
   - name: ✨ Preferred
     type: select
     proxies:
